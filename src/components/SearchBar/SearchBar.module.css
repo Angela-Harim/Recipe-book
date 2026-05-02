@@ -1,0 +1,24 @@
+.searchContainer {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+  width: 100%;
+}
+
+.searchInput {
+  width: 100%;
+  max-width: 400px;
+  padding: 12px 20px;
+  font-size: 1rem;
+  border: 2px solid #eee;
+  border-radius: 25px;
+  outline: none;
+  transition: border-color 0.3s ease;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  background-color: #fff;
+  color: #6b645a;
+}
+
+.searchInput:focus {
+  border-color: rgb(0, 0, 0); 
+}
